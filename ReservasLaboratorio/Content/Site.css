@@ -1,0 +1,141 @@
+﻿/* Set padding to keep content from hitting the edges */
+.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/* Override the default bootstrap behavior where horizontal description lists 
+   will truncate terms that are too long to fit in the left column 
+*/
+.dl-horizontal dt {
+    white-space: normal;
+}
+
+/* Set width on the form input elements since they're 100% wide by default */
+input,
+select,
+textarea {
+    max-width: 280px;
+}
+
+body {
+    background-color: #f9f0f7;
+    color: #4a3050;
+}
+
+/* Navbar */
+.navbar-dark.bg-dark {
+    background-color: #c9a8d4 !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff !important;
+}
+
+    .nav-link:hover {
+        color: #f9e6f5 !important;
+    }
+
+/* Títulos */
+h2 {
+    color: #9b6aad;
+    margin-bottom: 20px;
+}
+
+/* Tabla */
+.table {
+    background-color: #fff;
+}
+
+.thead-dark th {
+    background-color: #b893c8 !important;
+    color: white;
+    border-color: #b893c8 !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f3e6f8;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #b893c8;
+    border-color: #b893c8;
+    color: white;
+}
+
+    .btn-primary:hover {
+        background-color: #9b6aad;
+        border-color: #9b6aad;
+    }
+
+.btn-success {
+    background-color: #c4a8d4;
+    border-color: #c4a8d4;
+    color: white;
+}
+
+    .btn-success:hover {
+        background-color: #a880be;
+        border-color: #a880be;
+    }
+
+.btn-warning {
+    background-color: #e8c4e0;
+    border-color: #e8c4e0;
+    color: #4a3050;
+}
+
+    .btn-warning:hover {
+        background-color: #d9a8cf;
+        border-color: #d9a8cf;
+    }
+
+.btn-danger {
+    background-color: #d4a0bc;
+    border-color: #d4a0bc;
+    color: white;
+}
+
+    .btn-danger:hover {
+        background-color: #bf7fa3;
+        border-color: #bf7fa3;
+    }
+
+.btn-secondary {
+    background-color: #d8c4e0;
+    border-color: #d8c4e0;
+    color: #4a3050;
+}
+
+    .btn-secondary:hover {
+        background-color: #c4a8d4;
+        border-color: #c4a8d4;
+    }
+
+/* Formularios */
+.form-control:focus {
+    border-color: #c9a8d4;
+    box-shadow: 0 0 5px rgba(180, 130, 200, 0.4);
+}
+
+/* Footer */
+footer {
+    background-color: #e8d4f0;
+    color: #6a4080;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+/* Contenedor general */
+.container.body-content {
+    background-color: #fdf5ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+

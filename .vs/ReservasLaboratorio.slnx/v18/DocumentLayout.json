@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\datos\\laboratoriodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\datos\\laboratoriodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|c:\\users\\axlco\\onedrive\\desktop\\reservalab_maulen\\reservaslaboratorio\\reservaslaboratorio\\datos\\estudiantedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\datos\\estudiantedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\controllers\\laboratoriocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\controllers\\laboratoriocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\datos\\reservadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\datos\\reservadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\estudiante\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\estudiante\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\estudiante\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\estudiante\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\reserva\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\reserva\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\reserva\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\reserva\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\laboratorio\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\laboratorio\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\laboratorio\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\laboratorio\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\laboratorio\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\laboratorio\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\laboratorio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\laboratorio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\estudiante\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\estudiante\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\views\\estudiante\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\views\\estudiante\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\models\\laboratorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\models\\laboratorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\reservaslaboratorio\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7723D40-2FB1-49B2-ABC0-46253DB4CD1F}|ReservasLaboratorio\\ReservasLaboratorio.csproj|solutionrelative:reservaslaboratorio\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservaController.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\ReservaController.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Controllers\\ReservaController.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\ReservaController.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Controllers\\ReservaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:59.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstudianteDatos.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\EstudianteDatos.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Datos\\EstudianteDatos.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\EstudianteDatos.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Datos\\EstudianteDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:11.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LaboratorioDatos.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\LaboratorioDatos.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Datos\\LaboratorioDatos.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\LaboratorioDatos.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Datos\\LaboratorioDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:20.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LaboratorioController.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\LaboratorioController.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Controllers\\LaboratorioController.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\LaboratorioController.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Controllers\\LaboratorioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:51.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstudianteController.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\EstudianteController.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Controllers\\EstudianteController.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Controllers\\EstudianteController.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Controllers\\EstudianteController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA5wDAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:40.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Estudiante\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Editar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Estudiante\\Editar.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T21:41:06.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Web.config",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Web.config",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Web.config",
+              "RelativeToolTip": "ReservasLaboratorio\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-16T23:20:30.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReservaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\ReservaDatos.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Datos\\ReservaDatos.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Datos\\ReservaDatos.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Datos\\ReservaDatos.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAtwEgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:29:29.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Content\\Site.css",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Content\\Site.css",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Content\\Site.css",
+              "RelativeToolTip": "ReservasLaboratorio\\Content\\Site.css",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-16T23:52:44.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:14:11.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T23:49:35.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Laboratorio\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Eliminar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Laboratorio\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:34:17.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Laboratorio\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Editar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Laboratorio\\Editar.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:34:08.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Crear.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Laboratorio\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Crear.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Laboratorio\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:33:58.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Crear.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Estudiante\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Crear.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Estudiante\\Crear.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T21:40:55.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Global.asax.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Global.asax.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Global.asax.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:07:04.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Index.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Reserva\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Index.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Reserva\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:32:23.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Reserva\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Eliminar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Reserva\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:33:07.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Reserva\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Editar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Reserva\\Editar.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:32:56.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Crear.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Reserva\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Reserva\\Crear.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Reserva\\Crear.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:32:47.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Index.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Laboratorio\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Laboratorio\\Index.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Laboratorio\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T22:33:50.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Estudiante\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Eliminar.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Estudiante\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T21:41:19.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Index.cshtml",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Views\\Estudiante\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Views\\Estudiante\\Index.cshtml",
+              "RelativeToolTip": "ReservasLaboratorio\\Views\\Estudiante\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T21:40:27.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Estudiante.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:24:10.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Laboratorio.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Laboratorio.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Models\\Laboratorio.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Laboratorio.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Models\\Laboratorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:25:30.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "ReservasLaboratorio\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\axlco\\OneDrive\\Desktop\\ReservaLab_Maulen\\ReservasLaboratorio\\ReservasLaboratorio\\Models\\Reserva.cs",
+              "RelativeToolTip": "ReservasLaboratorio\\Models\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:26:12.609Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

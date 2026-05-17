@@ -1,0 +1,43 @@
+﻿@model ReservasLaboratorio.Models.Reserva
+@{ ViewBag.Title = "Editar Reserva"; }
+
+<h2>Editar Reserva</h2>
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.IdReserva)
+    <div class="form-group">
+        <label>Estudiante</label>
+        @Html.DropDownList("IdEstudiante", (SelectList)ViewBag.Estudiantes,
+            "-- Seleccione --", new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        <label>Laboratorio</label>
+        @Html.DropDownList("IdLaboratorio", (SelectList)ViewBag.Laboratorios,
+            "-- Seleccione --", new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.FechaReserva)
+        @Html.TextBoxFor(m => m.FechaReserva, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.HoraInicio)
+        @Html.TextBoxFor(m => m.HoraInicio, new { @class = "form-control", type = "time" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.HoraTermino)
+        @Html.TextBoxFor(m => m.HoraTermino, new { @class = "form-control", type = "time" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.Motivo)
+        @Html.TextBoxFor(m => m.Motivo, new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.EstadoReserva)
+        @Html.DropDownListFor(m => m.EstadoReserva, new SelectList(new[]
+        {
+            "Activa", "Pendiente", "Cancelada"
+        }, Model.EstadoReserva), new { @class = "form-control" })
+    </div>
+    <button type="submit" class="btn btn-success">Guardar</button>
+    @Html.ActionLink("Cancelar", "Index", null, new { @class = "btn btn-secondary" })
+}

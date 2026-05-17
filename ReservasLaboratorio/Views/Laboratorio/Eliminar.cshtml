@@ -1,0 +1,15 @@
+﻿@model ReservasLaboratorio.Models.Laboratorio
+@{ ViewBag.Title = "Eliminar Laboratorio"; }
+
+<h2>¿Eliminar este laboratorio?</h2>
+<p><strong>Nombre:</strong>    @Model.NombreLaboratorio</p>
+<p><strong>Capacidad:</strong> @Model.Capacidad personas</p>
+<p><strong>Ubicación:</strong> @Model.Ubicacion</p>
+<p><strong>Estado:</strong>    @Model.Estado</p>
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.IdLaboratorio)
+    <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+    @Html.ActionLink("Cancelar", "Index", null, new { @class = "btn btn-secondary" })
+}

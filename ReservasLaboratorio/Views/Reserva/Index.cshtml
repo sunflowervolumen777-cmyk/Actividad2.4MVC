@@ -1,0 +1,40 @@
+﻿@model IEnumerable<ReservasLaboratorio.Models.Reserva>
+@{ ViewBag.Title = "Reservas"; }
+
+<h2>Reservas</h2>
+@Html.ActionLink("Nueva Reserva", "Crear", null, new { @class = "btn btn-primary mb-3" })
+
+<table class="table table-bordered table-hover">
+    <thead class="thead-dark">
+        <tr>
+            <th>ID</th>
+            <th>Estudiante</th>
+            <th>Laboratorio</th>
+            <th>Fecha</th>
+            <th>Hora Inicio</th>
+            <th>Hora Término</th>
+            <th>Motivo</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.IdReserva</td>
+                <td>@r.NombreEstudiante</td>
+                <td>@r.NombreLaboratorio</td>
+                <td>@r.FechaReserva.ToString("dd/MM/yyyy")</td>
+                <td>@r.HoraInicio.ToString(@"hh\:mm")</td>
+                <td>@r.HoraTermino.ToString(@"hh\:mm")</td>
+                <td>@r.Motivo</td>
+                <td>@r.EstadoReserva</td>
+                <td>
+                    @Html.ActionLink("Editar", "Editar", new { id = r.IdReserva }, new { @class = "btn btn-warning btn-sm" })
+                    @Html.ActionLink("Eliminar", "Eliminar", new { id = r.IdReserva }, new { @class = "btn btn-danger btn-sm" })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

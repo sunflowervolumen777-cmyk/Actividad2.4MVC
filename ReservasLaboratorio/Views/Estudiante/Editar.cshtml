@@ -1,0 +1,26 @@
+﻿@model ReservasLaboratorio.Models.Estudiante
+@{ ViewBag.Title = "Editar Estudiante"; }
+
+<h2>Editar Estudiante</h2>
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.IdEstudiante)
+    <div class="form-group">
+        @Html.LabelFor(m => m.Rut)
+        @Html.TextBoxFor(m => m.Rut, new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.NombreCompleto)
+        @Html.TextBoxFor(m => m.NombreCompleto, new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.Correo)
+        @Html.TextBoxFor(m => m.Correo, new { @class = "form-control" })
+    </div>
+    <div class="form-group">
+        @Html.LabelFor(m => m.Carrera)
+        @Html.TextBoxFor(m => m.Carrera, new { @class = "form-control" })
+    </div>
+    <button type="submit" class="btn btn-success">Guardar</button>
+    @Html.ActionLink("Cancelar", "Index", null, new { @class = "btn btn-secondary" })
+}

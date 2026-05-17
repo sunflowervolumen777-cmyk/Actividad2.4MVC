@@ -1,0 +1,16 @@
+﻿@model ReservasLaboratorio.Models.Reserva
+@{ ViewBag.Title = "Eliminar Reserva"; }
+
+<h2>¿Eliminar esta reserva?</h2>
+<p><strong>Estudiante:</strong>   @Model.NombreEstudiante</p>
+<p><strong>Laboratorio:</strong>  @Model.NombreLaboratorio</p>
+<p><strong>Fecha:</strong>        @Model.FechaReserva.ToString("dd/MM/yyyy")</p>
+<p><strong>Motivo:</strong>       @Model.Motivo</p>
+<p><strong>Estado:</strong>       @Model.EstadoReserva</p>
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.IdReserva)
+    <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+    @Html.ActionLink("Cancelar", "Index", null, new { @class = "btn btn-secondary" })
+}
